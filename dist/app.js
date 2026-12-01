@@ -283,6 +283,8 @@ function renderMap(subject) {
       (subjectPages.length - topics) + " 個子頁";
   }
   scope.hidden = !subject;
+  // 進入科目後縮小頁首，讓地圖與閱讀區多顯示一些。
+  document.querySelector(".page-intro").classList.toggle("is-compact", Boolean(subject));
   document.querySelector("#page-title").textContent = subject ? subject.title + "概念地圖" : "圖書資訊學 × 技術服務";
   document.querySelector("#page-description").textContent = subject ? subjectDescriptions[subject.id] :
     "進入任一科看完整地圖，或沿跨科關係對照原文。";
@@ -1040,9 +1042,145 @@ function installNavigation() {
   window.addEventListener("pagehide", () => rememberPosition());
 }
 
+const searchLimit = 30;
+
+function searchText(value) {
+  return value.normalize("NFKC").toLowerCase();
+}
+
+function buildSearchIndex() {
+  const entries = [];
+  for (const page of data.pages) {
+    if (page.sync?.removed) continue;
+    const pageTitle = searchText(page.title);
+    entries.push({ page, pageTitle, title: "", body: searchText(page.guide ?? ""), raw: page.guide ?? "" });
+    for (const section of [...page.sections, ...(page.sync?.sections ?? [])]) {
+      const raw = [section.guide, section.quote].filter(Boolean).join("\n");
+      entries.push({ page, section, pageTitle, title: searchText(section.title), body: searchText(raw), raw });
+    }
+  }
+  return entries;
+}
+
+function searchSnippet(raw, terms) {
+  const text = raw.replace(/\s+/g, " ").trim();
+  const folded = searchText(text);
+  // NFKC 可能改變字數；長度不同時不標示位置，只顯示開頭。
+  const aligned = folded.length === text.length;
+  const first = aligned ? Math.min(...terms.map(term => folded.indexOf(term)).filter(index => index >= 0), Infinity) : Infinity;
+  const start = Number.isFinite(first) ? Math.max(0, first - 18) : 0;
+  const piece = text.slice(start, start + 78);
+  const node = element("span", "search-snippet");
+  if (start > 0) node.append("…");
+  if (!aligned) {
+    node.append(piece);
+  } else {
+    const foldedPiece = folded.slice(start, start + 78);
+    let cursor = 0;
+    while (cursor < piece.length) {
+      const hit = terms.map(term => ({ at: foldedPiece.indexOf(term, cursor), length: term.length }))
+        .filter(match => match.at >= 0).sort((a, b) => a.at - b.at || b.length - a.length)[0];
+      if (!hit) break;
+      node.append(piece.slice(cursor, hit.at), element("mark", "", piece.slice(hit.at, hit.at + hit.length)));
+      cursor = hit.at + hit.length;
+    }
+    node.append(piece.slice(cursor));
+  }
+  if (start + 78 < text.length) node.append("…");
+  return node;
+}
+
+function installSearch() {
+  const box = document.querySelector("#site-search");
+  const input = document.querySelector("#search-input");
+  const panel = document.querySelector("#search-results");
+  const status = document.querySelector("#search-status");
+  const list = document.querySelector("#search-list");
+  if (!box || !input || !panel || !status || !list) return;
+  let index;
+
+  function close() {
+    panel.hidden = true;
+  }
+
+  function search() {
+    const terms = searchText(input.value).split(/\s+/).filter(Boolean);
+    list.replaceChildren();
+    if (!terms.length) {
+      close();
+      return;
+    }
+    index ??= buildSearchIndex();
+    const matches = [];
+    for (const entry of index) {
+      // 每個詞都要出現；小節至少要有一個詞出現在自己的標題或內文，避免整頁的小節全部列出。
+      let score = 0;
+      let own = !entry.section;
+      for (const term of terms) {
+        const inOwn = entry.title.includes(term) ? 3 : entry.body.includes(term) ? 1 : 0;
+        const inPage = entry.pageTitle.includes(term) ? (entry.section ? 1 : 4) : 0;
+        if (!inOwn && !inPage) {
+          score = 0;
+          break;
+        }
+        if (inOwn) own = true;
+        score += Math.max(inOwn, inPage);
+      }
+      if (score && own) matches.push({ entry, score });
+    }
+    matches.sort((a, b) => b.score - a.score);
+    for (const { entry } of matches.slice(0, searchLimit)) {
+      const { page, section } = entry;
+      const link = routeLink(noteUrl(page.id, section?.id), "search-result");
+      link.append(element("span", "search-path", pageSubject(page.id).title + " · " + page.shortTitle),
+        element("strong", "", section ? section.title : page.title));
+      if (entry.raw) link.append(searchSnippet(entry.raw, terms));
+      const item = element("li");
+      item.append(link);
+      list.append(item);
+    }
+    status.textContent = !matches.length ? "找不到符合的筆記。"
+      : matches.length > searchLimit ? "找到 " + matches.length + " 筆，顯示前 " + searchLimit + " 筆。"
+      : "找到 " + matches.length + " 筆。";
+    panel.hidden = false;
+    panel.scrollTop = 0;
+  }
+
+  input.addEventListener("input", event => {
+    if (!event.isComposing) search();
+  });
+  input.addEventListener("compositionend", search);
+  input.addEventListener("focus", () => {
+    if (input.value.trim()) search();
+  });
+  box.addEventListener("keydown", event => {
+    if (event.isComposing) return;
+    if (event.key === "Escape") {
+      if (panel.hidden) input.value = "";
+      close();
+      input.focus();
+      return;
+    }
+    if (event.key !== "ArrowDown" && event.key !== "ArrowUp" || panel.hidden) return;
+    const links = [...list.querySelectorAll("a")];
+    if (!links.length) return;
+    event.preventDefault();
+    const current = links.indexOf(document.activeElement);
+    const next = event.key === "ArrowDown" ? current + 1 : current - 1;
+    if (next < 0) input.focus();
+    else links[Math.min(next, links.length - 1)].focus();
+  });
+  list.addEventListener("click", event => {
+    if (event.target.closest("a")) close();
+  });
+  document.addEventListener("pointerdown", event => {
+    if (!box.contains(event.target)) close();
+  });
+}
+
 async function start() {
   try {
-    const response = await fetch("./data.json");
+    const response = await fetch("./data.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     data = await response.json();
     groups = new Map(data.groups.map(group => [group.id, group]));
@@ -1060,6 +1198,7 @@ async function start() {
       routeLink(subjectUrl(subject.id), "subject-tab", subject.title)));
     subjectNavigation.hidden = false;
     installNavigation();
+    installSearch();
     new ResizeObserver(drawEdges).observe(surface);
     window.addEventListener("resize", drawEdges);
     renderLocation();

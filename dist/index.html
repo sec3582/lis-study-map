@@ -21,6 +21,14 @@
         <span>圖資筆記</span>
       </a>
       <div class="header-actions">
+        <div class="site-search" id="site-search" role="search">
+          <input id="search-input" type="search" placeholder="搜尋筆記" aria-label="搜尋筆記標題與內容"
+            aria-controls="search-results" autocomplete="off" spellcheck="false">
+          <div id="search-results" class="search-results" hidden>
+            <p id="search-status" class="search-status" role="status"></p>
+            <ul id="search-list" class="search-list"></ul>
+          </div>
+        </div>
         <a id="subject-source" class="source-button" href="https://app.notion.com/p/3f6bb328bd3e809aad08c7ca6ff4e5c0" target="_blank" rel="noopener" hidden>Notion 原始筆記</a>
         <button id="sync-open" class="source-button sync-primary" type="button" aria-haspopup="dialog">檢查 Notion 更新</button>
       </div>

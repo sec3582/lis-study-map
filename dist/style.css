@@ -515,6 +515,9 @@ th { background: #edf4ee; }
   border-radius: 10px;
   background: #f5f8f4;
 }
+.note-context > summary { cursor: pointer; color: var(--forest); }
+.note-context > summary > h3 { display: inline; margin: 0; }
+.note-context[open] > summary { margin-bottom: 6px; }
 .context-kicker { display: block; color: var(--muted); font-size: .875rem; font-weight: 660; }
 .context-sequence, .group-sequences, .sequence-path {
   list-style: none;

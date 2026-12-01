@@ -545,12 +545,36 @@ function contextRelations(context, page, title, links, className = "") {
   context.append(section);
 }
 
+const contextPreferenceKey = "study-map.note-context-collapsed";
+
+function contextCollapsed() {
+  try {
+    return localStorage.getItem(contextPreferenceKey) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function rememberContextCollapsed(collapsed) {
+  try {
+    if (collapsed) localStorage.setItem(contextPreferenceKey, "1");
+    else localStorage.removeItem(contextPreferenceKey);
+  } catch {
+    // 無法儲存偏好時，仍可在這一頁收合。
+  }
+}
+
 function renderNoteContext(panel, page, links) {
   const cited = (data.notionLinks ?? []).filter(link => link.fromPageId === page.id).map(link => pages.get(link.toPageId));
   const citing = (data.notionLinks ?? []).filter(link => link.toPageId === page.id).map(link => pages.get(link.fromPageId));
   if (!links.length && !cited.length && !citing.length) return;
-  const context = element("section", "note-context");
-  context.append(element("h3", "", "本頁脈絡"));
+  const context = element("details", "note-context");
+  context.open = !contextCollapsed();
+  const contextTitle = element("summary");
+  contextTitle.append(element("h3", "", "本頁脈絡"));
+  context.append(contextTitle);
+  // 只記錄使用者親自點選的收合；返回上一頁時還原的狀態不寫入偏好。
+  contextTitle.addEventListener("click", () => rememberContextCollapsed(context.open));
   const withinGroup = link => [link.from, link.to].every(endpoint => pages.get(endpoint.pageId).group === page.group);
   const mainSequence = links.filter(link => withinGroup(link) && link.kind === "sequence" && link.from.pageId !== link.to.pageId);
   const incoming = mainSequence.filter(link => link.to.pageId === page.id);

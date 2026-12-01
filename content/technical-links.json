@@ -43,5 +43,77 @@
     "from": { "pageId": "48bbb328bd3e82e794a681d28fa509b3", "sectionId": "world-documentation" },
     "to": { "pageId": "c541283df20948d6a303b57e927c4620", "sectionId": "historical-origins" },
     "evidence": "explicit"
+  },
+  {
+    "id": "seven-epitomes-in-discipline-and-catalog",
+    "kind": "cross-subject",
+    "label": "從學科源頭讀到《七略》的著錄方法",
+    "description": "圖書資訊學把劉向、劉歆的《別錄》與《七略》視為早期的圖書館學。技術服務說明《七略》著錄 603 家，確定了著錄方法，並應用互見、分析與附註。原文的「跨科對照」也把兩頁並列。",
+    "from": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "catalog-tradition" },
+    "to": { "pageId": "67febf2dc61049f799bb104ff8a30d71", "sectionId": "qilue-catalog" },
+    "evidence": "explicit"
+  },
+  {
+    "id": "cutter-rules-to-dictionary-catalog",
+    "kind": "cross-subject",
+    "label": "從 1876 年的克特規則讀到字典式目錄",
+    "description": "圖書資訊學把 1876 年發行的字典式目錄克特規則列為專業的共同工具。技術服務說明字典式目錄如何把著者、書名與主題款目混排，克特表則處理同類書在書架上的排列。原文的「跨科對照」請讀者對照〈目錄的歷史與功能〉，這一段位於它的子頁。",
+    "from": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "professional-institutions" },
+    "to": { "pageId": "768bb328bd3e835a9633018bbfd346cd", "sectionId": "cutter-tools" },
+    "evidence": "explicit"
+  },
+  {
+    "id": "imperial-collections-to-collection-halls",
+    "kind": "cross-subject",
+    "label": "從宮廷與私人藏書讀到藏書樓的類型",
+    "description": "圖書館史指出清朝以前的藏書主要屬於宮廷或私人，利用者限於少數人。技術服務把藏書樓分成官府、私家與書院三類，官府藏書再分皇家內府、中央與地方。對照兩頁，可以分辨收藏制度與提供利用的對象。",
+    "from": { "pageId": "17b45e25b5504938b2a131f3a3da384e", "sectionId": "chinese-history" },
+    "to": { "pageId": "11f01269ced04fc086def2f052fadd24", "sectionId": "official-collections" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "public-service-to-guyue-library",
+    "kind": "cross-subject",
+    "label": "用古越藏書樓看新式圖書館的公共服務",
+    "description": "圖書資訊學用「新式圖書館與公共服務需求」說明清末民初為何需要專業館員。技術服務記錄古越藏書樓以存古、開新為宗旨，並在 1904 年正式對外開放，可作為藏書樓走向公開閱覽的實例。",
+    "from": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "late-qing-education" },
+    "to": { "pageId": "11f01269ced04fc086def2f052fadd24", "sectionId": "guyue-public-access" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "kilgour-to-bibliographic-utilities",
+    "kind": "cross-subject",
+    "label": "從 OCLC 的創立讀到書目中心的運作",
+    "description": "圖書資訊學介紹克爾格在 1967 年創立 OCLC，讓各館共享書目紀錄，不必重複描述同一本書。技術服務說明書目中心的資料庫是線上聯合目錄，會員貢獻並下載書目紀錄，目錄同時記錄各館的館藏資訊。",
+    "from": { "pageId": "5cfbb328bd3e839985c981fc833a938a", "sectionId": "kilgour" },
+    "to": { "pageId": "96b7076ec2614a7c8debcf0f697bc6f7", "sectionId": "bibliographic-utilities" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "bibliography-and-library-catalog",
+    "kind": "cross-subject",
+    "label": "分辨書目與圖書館目錄",
+    "description": "兩科都區分書目與圖書館目錄。目錄呈現一館或多館的館藏，書目不受館藏範圍限制。圖書資訊學由此說明文獻學的來源，並指出技術服務的「西方目錄學」主要介紹圖書館目錄。技術服務再補充目錄以索書號指出取書位置。",
+    "from": { "pageId": "48bbb328bd3e82e794a681d28fa509b3", "sectionId": "bibliography" },
+    "to": { "pageId": "489199224b0548a49e08330fe48b721f", "sectionId": "catalog-definition" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "standardization-to-bibliographic-exchange",
+    "kind": "cross-subject",
+    "label": "從標準化讀到書目資料的交換",
+    "description": "圖書資訊學介紹歐尼領導 Z39 委員會推動標準化，讓各館書目能互通共享。技術服務說明書目來源廣泛時，需要一致的格式、權威控制並淘汰重複資料。IFLA 自 1974 年起把書目控制推展到國際。",
+    "from": { "pageId": "412bb328bd3e8174aee6c05881543b0d", "sectionId": "orne" },
+    "to": { "pageId": "c541283df20948d6a303b57e927c4620", "sectionId": "bibliographic-cooperation" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "opac-idea-to-generations",
+    "kind": "cross-subject",
+    "label": "從 OPAC 的構想讀到三代發展",
+    "description": "圖書資訊學記錄 Swanson 在 1964 年提出 OPAC 的觀念，構想與 Bush 的 Memex 相近。技術服務接著說明 1980 年代起的三代線上公用目錄，從仿照卡片目錄發展到 Web 介面與 Z39.50。",
+    "from": { "pageId": "d88bb328bd3e82c18849816b95ad911a", "sectionId": "library-catalog" },
+    "to": { "pageId": "f50ebffa4aa546c29151aa51b325b2ab", "sectionId": "opac-generations" },
+    "evidence": "editorial"
   }
 ]

@@ -1,0 +1,292 @@
+{
+  "groups": [
+    {
+      "id": "information-organization",
+      "title": "資訊組織",
+      "chapter": "壹、資訊組織概論",
+      "question": "資訊整理後，怎麼讓人辨認、找到與取得？",
+      "summary": "先看資訊組織的功能，再看圖書館如何用書目控制處理館藏，最後認識目錄、聯合查詢與資源探索的用途。"
+    },
+    {
+      "id": "chinese-cataloging",
+      "title": "中國古代目錄學",
+      "chapter": "貳、中國古代目錄學",
+      "question": "古人如何整理、分類與介紹典籍？",
+      "summary": "從目錄學與校讎方法出發，認識藏書樓、各代目錄書，以及《七略》到《四庫全書總目》的分類與著錄。"
+    },
+    {
+      "id": "western-bibliography",
+      "title": "西方目錄學",
+      "chapter": "參、西方目錄學",
+      "question": "圖書館目錄如何從有序款目發展成探索工具？",
+      "summary": "先區分目錄的形式與查找入口，再循克特、FRBR 與 LRM 等線索理解目錄功能，最後看線上公用目錄如何實作這些功能。"
+    },
+    {
+      "id": "cataloging",
+      "title": "編目概論",
+      "chapter": "伍、編目概論",
+      "question": "一本書如何成為可查找、可交換的書目紀錄？",
+      "summary": "走過主題分析、資料描述及檢索點，看看館員與讀者如何使用紀錄，以及編目規則、分類法和機讀格式各自的作用。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "organization-to-chinese-catalogs",
+      "kind": "related",
+      "label": "從編製目錄看古代典籍如何被整理",
+      "description": "資訊組織把編製目錄或清單列為基本功能，筆記將這個功能連到中國古代目錄書。藏書樓的典籍增加後，登記、分類與簡要說明讓人能辨認家數與內容，沿目錄找到資料。",
+      "from": { "pageId": "86d8dfad8ed94d5fa8b3a33a8a6e429e", "sectionId": "standard-catalogs" },
+      "to": { "pageId": "67febf2dc61049f799bb104ff8a30d71", "sectionId": "catalog-purpose" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "organization-to-cutter",
+      "kind": "related",
+      "label": "把組織功能化為檢索入口",
+      "description": "資訊組織筆記把檢索點與權威控制連到克特的款目與參照。可從克特希望讀者找到或選擇資料的目標，回看著者、題名、主題等入口要解決的問題。",
+      "from": { "pageId": "86d8dfad8ed94d5fa8b3a33a8a6e429e", "sectionId": "retrieval-function" },
+      "to": { "pageId": "768bb328bd3e835a9633018bbfd346cd", "sectionId": "cutter-objectives" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "cataloging-access-to-opac",
+      "kind": "related",
+      "label": "在 OPAC 使用編目欄位",
+      "description": "編目時建立題名、著者與主題等入口。第一代 OPAC 把卡片目錄電腦化，讓讀者在線上利用這些入口查到館藏。",
+      "from": { "pageId": "919bb328bd3e83ee93730142dbf2741a", "sectionId": "access-points" },
+      "to": { "pageId": "f50ebffa4aa546c29151aa51b325b2ab", "sectionId": "opac-access" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "bibliographic-control-to-cataloging",
+      "kind": "related",
+      "label": "以編目落實書目控制",
+      "description": "書目控制以共同標準組織資訊記錄，建立及維護書目檔。編目在館藏層次實作這些工作，透過主題分析與記述，把個別資源整理成可利用的紀錄。",
+      "from": { "pageId": "d83e9f8b43b544c490c46a0b48ffed0b", "sectionId": "bibliographic-control" },
+      "to": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "cataloging-scope" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "organization-to-bibliographic-control",
+      "kind": "sequence",
+      "label": "從整理資訊走到書目控制",
+      "description": "資訊組織說明整理與查找功能。接著把問題放到圖書館，看如何按照共同標準建立、編排與維護館藏紀錄。",
+      "from": { "pageId": "86d8dfad8ed94d5fa8b3a33a8a6e429e", "sectionId": "information-organization" },
+      "to": { "pageId": "d83e9f8b43b544c490c46a0b48ffed0b", "sectionId": "bibliographic-control" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "bibliographic-control-to-retrieval-tools",
+      "kind": "sequence",
+      "label": "從建立紀錄走到查找工具",
+      "description": "共同標準讓目錄、書目和索引累積可用的紀錄。把這些成果放回讀者的查找情境，可比較目錄、聯合查詢與資源探索涵蓋哪些資料。",
+      "from": { "pageId": "d83e9f8b43b544c490c46a0b48ffed0b", "sectionId": "bibliographic-control" },
+      "to": { "pageId": "96b7076ec2614a7c8debcf0f697bc6f7", "sectionId": "retrieval-tools" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "bibliographic-control-history",
+      "kind": "related",
+      "label": "追溯國際書目的構想",
+      "description": "從書目控制的定義延伸到歷史，可以看到建立國際書目、掌握知識資源如何成為書目組織的早期動力。",
+      "from": { "pageId": "d83e9f8b43b544c490c46a0b48ffed0b", "sectionId": "bibliographic-control" },
+      "to": { "pageId": "c541283df20948d6a303b57e927c4620", "sectionId": "historical-origins" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "chinese-bibliography-to-textual-scholarship",
+      "kind": "sequence",
+      "label": "從目錄學的目的讀校讎方法",
+      "description": "目錄學關心典籍的整理、辨識與利用。校讎、互著及別裁能說明整理過程中如何處理版本文字、一書多類和書中獨立內容。",
+      "from": { "pageId": "1a89baf54c0d4336b6bb099476ef28c9", "sectionId": "cataloging-definition" },
+      "to": { "pageId": "40cbb328bd3e806eb693d351357a76e4", "sectionId": "textual-scholarship" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "textual-scholarship-to-collections",
+      "kind": "sequence",
+      "label": "把整理方法放回藏書場所",
+      "description": "整理典籍需要處理手上的版本與內容。接著看官府藏書、藏書樓及文淵閣等場所如何聚集並保存典籍，為目錄書提供整理對象。",
+      "from": { "pageId": "40cbb328bd3e806eb693d351357a76e4", "sectionId": "textual-scholarship" },
+      "to": { "pageId": "11f01269ced04fc086def2f052fadd24", "sectionId": "official-collections" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "collections-to-catalog-books",
+      "kind": "sequence",
+      "label": "從保存典籍走到登記與編排",
+      "description": "藏書樓集合並保存典籍，藏書增加後也需要編製清單。可從目錄書理解古人如何登記書籍、分類並附上說明。",
+      "from": { "pageId": "11f01269ced04fc086def2f052fadd24", "sectionId": "official-collections" },
+      "to": { "pageId": "67febf2dc61049f799bb104ff8a30d71", "sectionId": "catalog-purpose" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "qilue-to-classification",
+      "kind": "sequence",
+      "label": "用《七略》讀早期分類架構",
+      "description": "《七略》保存典籍的類別、著錄與敘錄。從具體目錄讀到六藝略等分類，可以再對照後來的四部分類如何安排典籍。",
+      "from": { "pageId": "67febf2dc61049f799bb104ff8a30d71", "sectionId": "qilue-catalog" },
+      "to": { "pageId": "c4350351daa7494ebbe06570892356b2", "sectionId": "six-classification" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "siku-records-to-siku-classes",
+      "kind": "related",
+      "label": "對照官修總目與四部分類",
+      "description": "從《四庫全書總目》的位置回到經、史、子、集，可看到這部目錄如何整理典籍並呈現分類系統。",
+      "from": { "pageId": "67febf2dc61049f799bb104ff8a30d71", "sectionId": "siku-catalog" },
+      "to": { "pageId": "c4350351daa7494ebbe06570892356b2", "sectionId": "siku-classification" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "catalog-scenario-to-definition",
+      "kind": "sequence",
+      "label": "從找《小王子》開始理解目錄",
+      "description": "想查本館有沒有《小王子》、有哪些版本時，可以先從讀者的需求出發，再回到目錄作為一組有序館藏紀錄的定義。",
+      "from": { "pageId": "41fbb328bd3e81a49e32fd6a2dbeb403", "sectionId": "little-prince-scenario" },
+      "to": { "pageId": "489199224b0548a49e08330fe48b721f", "sectionId": "catalog-definition" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "catalog-definition-to-forms",
+      "kind": "sequence",
+      "label": "辨認同一功能的不同載體",
+      "description": "目錄用有序紀錄呈現館藏。理解定義後，可比較書本式、卡片式與線上形式如何承載或呈現這些紀錄。",
+      "from": { "pageId": "489199224b0548a49e08330fe48b721f", "sectionId": "catalog-definition" },
+      "to": { "pageId": "41946991d368485fbe08b9eefd15a08d", "sectionId": "catalog-forms" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "catalog-forms-to-function-history",
+      "kind": "sequence",
+      "label": "從目錄載體進入目錄功能",
+      "description": "看過不同形式後，下一頁問這些目錄應該做到什麼。從克特開始，追蹤理論如何逐步把尋找、識別、選擇、獲取及探索納入考量。",
+      "from": { "pageId": "41946991d368485fbe08b9eefd15a08d", "sectionId": "catalog-forms" },
+      "to": { "pageId": "72f485217f6c47849c90ae3bfb833dc8", "sectionId": "catalog-function-evolution" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "catalog-function-to-opac",
+      "kind": "sequence",
+      "label": "在 OPAC 看見目錄的查找功能",
+      "description": "目錄理論說明讀者需要找到哪些資料和關聯。再看 OPAC 如何提供著者、題名與主題檢索，以及後續線上介面增加的查找方式。",
+      "from": { "pageId": "72f485217f6c47849c90ae3bfb833dc8", "sectionId": "catalog-function-evolution" },
+      "to": { "pageId": "f50ebffa4aa546c29151aa51b325b2ab", "sectionId": "opac-access" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "cutter-to-lubetzky",
+      "kind": "sequence",
+      "label": "從三項目標進入規則原則",
+      "description": "克特以讀者找書、比較館藏與選書為目標。下一時期的魯比茲基與巴黎原則進一步整理辨認作品、集中相關版本與一致款目的功能。",
+      "from": { "pageId": "768bb328bd3e835a9633018bbfd346cd", "sectionId": "cutter-objectives" },
+      "to": { "pageId": "87cbb328bd3e83ca95b081b4f4134bc0", "sectionId": "lubetzky-functions" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "lubetzky-to-frbr-tasks",
+      "kind": "sequence",
+      "label": "把目錄功能放進使用者任務",
+      "description": "從辨認和集中作品與版本的要求，追到 FRBR 的使用者任務，理解讀者如何尋找、識別、選擇與獲取資源。",
+      "from": { "pageId": "87cbb328bd3e83ca95b081b4f4134bc0", "sectionId": "lubetzky-functions" },
+      "to": { "pageId": "005bb328bd3e83e187c60192caa46cd8", "sectionId": "frbr-user-tasks" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "frbr-to-navigation",
+      "kind": "sequence",
+      "label": "從完成指定任務延伸到導覽",
+      "description": "在 FRBR 的四項使用者任務之外，斯維諾尼斯強調讓讀者沿書目關係移動。用導覽理解何以目錄也能支援探索未知資源。",
+      "from": { "pageId": "005bb328bd3e83e187c60192caa46cd8", "sectionId": "frbr-user-tasks" },
+      "to": { "pageId": "7ccbb328bd3e8249ad5f014b08cadb67", "sectionId": "navigation" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "navigation-to-lrm",
+      "kind": "sequence",
+      "label": "沿書目關係走到整合模型",
+      "description": "目錄能按資源間的關係支援導覽。追到後期整合模型，便能透過 LRM 的實體與關係思考探索需要哪些資料結構。",
+      "from": { "pageId": "7ccbb328bd3e8249ad5f014b08cadb67", "sectionId": "navigation" },
+      "to": { "pageId": "6aebb328bd3e8359ab3301a71edf0b22", "sectionId": "lrm-entities" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "catalog-history-to-effectiveness",
+      "kind": "related",
+      "label": "用操作條件檢查目錄功能",
+      "description": "歷史筆記梳理目錄需要承擔的任務，理想目錄的補充把問題帶回使用者如何理解、查找並取得符合需求的紀錄。",
+      "from": { "pageId": "72f485217f6c47849c90ae3bfb833dc8", "sectionId": "catalog-function-evolution" },
+      "to": { "pageId": "b95bb328bd3e8263838181db6e2ae0c2", "sectionId": "effective-catalog" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "opac-to-discovery",
+      "kind": "related",
+      "label": "從查本館館藏擴及資源探索",
+      "description": "OPAC 的後續發展提到跨庫查詢與資源探索。回到檢索工具比較，可以看出範圍擴大時，系統如何整合不同來源並呈現結果。",
+      "from": { "pageId": "f50ebffa4aa546c29151aa51b325b2ab", "sectionId": "beyond-opac" },
+      "to": { "pageId": "96b7076ec2614a7c8debcf0f697bc6f7", "sectionId": "search-comparison" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "cataloging-scope-to-purposes",
+      "kind": "sequence",
+      "label": "從編目分工讀館員與讀者用途",
+      "description": "主題分析與形體描述各提供不同資料。接著用館員排架、流通、規劃館藏，以及讀者辨識與查找資源的需求，理解紀錄為何要設這些欄位。",
+      "from": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "cataloging-scope" },
+      "to": { "pageId": "919bb328bd3e83ee93730142dbf2741a", "sectionId": "cataloging-purposes" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "cataloging-purposes-to-standards",
+      "kind": "sequence",
+      "label": "為館藏紀錄建立一致做法",
+      "description": "知道紀錄要同時支援管理與查找後，再讀技術規範如何涵蓋分類、編目、建檔和檢索，以及使用哪些工具維持一致。",
+      "from": { "pageId": "919bb328bd3e83ee93730142dbf2741a", "sectionId": "cataloging-purposes" },
+      "to": { "pageId": "7f8bb328bd3e828683e901f87980411a", "sectionId": "technical-standards" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "cataloging-content-and-description",
+      "kind": "related",
+      "label": "區分主題分析與形體描述",
+      "description": "同一本書的分類號與主題標目來自內容分析，題名、版本與出版資訊等來自形體分析。它們可一起出現在一筆紀錄，也各自支援辨認與利用。",
+      "from": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "subject-cataloging" },
+      "to": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "descriptive-cataloging" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "cataloging-cards-to-access-points",
+      "kind": "related",
+      "label": "從目錄卡辨認附加入口",
+      "description": "從編目目的看出讀者可能依不同著者或主題查找。回到卡片下方的追尋項，可以確認哪些姓名用來另外建立供查找的款目。",
+      "from": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "added-entries" },
+      "to": { "pageId": "919bb328bd3e83ee93730142dbf2741a", "sectionId": "access-points" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "isbd-description-to-ideal-rules",
+      "kind": "related",
+      "label": "把 ISBD 的項目與標點放回規則",
+      "description": "編目標準的筆記直接連回八大項與目錄卡。共同順序、標點和著錄層次讓不同館的紀錄容易對照；檢索點另需適當規則。",
+      "from": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "isbd-description" },
+      "to": { "pageId": "7f8bb328bd3e828683e901f87980411a", "sectionId": "ideal-rules" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "bibliographic-cooperation-to-standardization",
+      "kind": "related",
+      "label": "從國際合作讀著錄規範",
+      "description": "掌握跨國或跨館書目資料需要合作規範。從書目控制的歷史延伸到 IFLA 會議與 ISBD，可看出世界書目理想與共同著錄標準之間的關係。",
+      "from": { "pageId": "c541283df20948d6a303b57e927c4620", "sectionId": "bibliographic-cooperation" },
+      "to": { "pageId": "8cdbb328bd3e8245a4330101bc22830e", "sectionId": "bibliographic-standardization" },
+      "evidence": "editorial"
+    }
+  ],
+  "overview": [
+    "organization-to-chinese-catalogs",
+    "organization-to-cutter",
+    "cataloging-access-to-opac",
+    "bibliographic-control-to-cataloging"
+  ]
+}

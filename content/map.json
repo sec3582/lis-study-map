@@ -1,0 +1,370 @@
+{
+  "groups": [
+    {
+      "id": "library",
+      "title": "圖書館作為機構",
+      "question": "圖書館如何形成、為誰服務，又如何隨媒體改變？",
+      "summary": "從定義與起源認識圖書館，再比較功能、核心價值與不同的館藏及服務型態。"
+    },
+    {
+      "id": "library-science",
+      "title": "圖書館學",
+      "question": "圖書館實務如何發展成一門專業與學科？",
+      "summary": "沿著研究對象、專業形成、服務原則與學術理論，理解圖書館學如何研究實務，也如何指引實務。"
+    },
+    {
+      "id": "information-science",
+      "title": "資訊科學",
+      "question": "資訊如何被組織、檢索與使用？這些研究如何發展？",
+      "summary": "先掌握資訊科學的研究範圍，再沿歷史與人物，看不同時期如何面對文獻組織、檢索及資訊服務的問題。"
+    },
+    {
+      "id": "concepts",
+      "title": "共用概念",
+      "question": "資料、資訊、知識與智慧有何差別？",
+      "summary": "用 DIKW 區分概念層次，再透過資訊性質、知識種類與子頁案例，看這些詞在研究和實務中如何使用。"
+    },
+    {
+      "id": "integration",
+      "title": "學科交會與社區應用",
+      "question": "兩門學科在哪裡交會？這些觀點如何運用在社區？",
+      "summary": "以館藏、書目與找書為例理解學科交會，再轉向社區情境，區分科技培力與館員提供的服務。"
+    },
+    {
+      "id": "data-science",
+      "title": "資料科學",
+      "question": "資料科學與資訊科學如何分工，又如何一起改善服務？",
+      "summary": "從統計與資料分析的根源走到實際工作，再以圖書推薦理解跨學科分工和資料判斷的界線。"
+    },
+    {
+      "id": "library-regulations",
+      "title": "圖書館相關法規",
+      "question": "法律如何規範圖書館的設立與營運，並保障讀者權益？",
+      "summary": "從《圖書館法》的目的、定義與分類，讀到營運與技術規範、資訊權益、特殊讀者服務、出版品送存及評鑑。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "institution-to-field",
+      "kind": "overview",
+      "label": "研究機構的運作與服務",
+      "description": "圖書館學研究圖書館如何發展、組織館藏及服務讀者。從機構定義出發，可以理解為什麼圖書館學同時關心管理、技術與讀者使用。",
+      "from": { "pageId": "6c81b2318fd44576a2f20964527ad7b4", "sectionId": "modern-definition" },
+      "to": { "pageId": "0d2eb11965bc4354bbfb5134069295cd", "sectionId": "library-science-scope" },
+      "evidence": "explicit",
+      "overviewGroup": 1
+    },
+    {
+      "id": "library-science-to-integration",
+      "kind": "overview",
+      "label": "在共同問題上交會",
+      "description": "從圖書館學出發，挑選館藏與服務讀者需要組織書目、設計查找方式。這些共同問題促成兩門學科在研究、課程與專業教育上的交會。",
+      "from": { "pageId": "0d2eb11965bc4354bbfb5134069295cd", "sectionId": "library-science-scope" },
+      "to": { "pageId": "412bb328bd3e81339ab9cf803a09d153", "sectionId": "common-problems" },
+      "evidence": "explicit",
+      "overviewGroup": 2
+    },
+    {
+      "id": "information-science-to-integration",
+      "kind": "overview",
+      "label": "在共同問題上交會",
+      "description": "從資訊科學出發，資訊組織、檢索與使用的研究能解釋讀者如何找到館藏。把這些研究放回圖書館的服務情境，就能看見兩門學科的交集。",
+      "from": { "pageId": "412bb328bd3e81b3bd84ea31445a39cd", "sectionId": "information-science-scope" },
+      "to": { "pageId": "412bb328bd3e81339ab9cf803a09d153", "sectionId": "common-problems" },
+      "evidence": "explicit",
+      "overviewGroup": 2
+    },
+    {
+      "id": "community-mission-in-practice",
+      "kind": "overview",
+      "label": "把社區功能落實為居民服務",
+      "description": "圖書館把社區放在服務中心。長者網路掛號的案例讓這個使命變得具體：館員先理解居民需求，再以教學、資源或轉介提供協助。",
+      "from": { "pageId": "c7b981ea95db407381f6c7d8060dd3ee", "sectionId": "community-function" },
+      "to": { "pageId": "4f782bcbb2a24a66a13f92d7cc6b68df", "sectionId": "elderly-registration" },
+      "evidence": "explicit",
+      "overviewGroup": 3
+    },
+    {
+      "id": "shared-service-division",
+      "kind": "overview",
+      "label": "在同一項服務裡分工",
+      "description": "以圖書推薦為例，資訊科學可從資源描述、檢索與使用者需求切入，資料科學則可分析使用行為、建立模型與評估推薦結果。兩種做法能在同一套服務中配合。",
+      "from": { "pageId": "412bb328bd3e81b3bd84ea31445a39cd", "sectionId": "information-science-scope" },
+      "to": { "pageId": "bf1bb328bd3e83b0b012816582599b5b", "sectionId": "recommendation-system" },
+      "evidence": "explicit",
+      "overviewGroup": 4
+    },
+    {
+      "id": "dikw-and-field-names",
+      "kind": "overview",
+      "label": "區分概念層次與學科",
+      "description": "DIKW 梳理資料、資訊、知識與智慧的意義。資料科學與資訊科學的形成則要各自追溯方法與研究社群，兩門學科有各自的發展背景。",
+      "from": { "pageId": "412bb328bd3e8186b639f8275b88e9a2", "sectionId": "dikw-distinction" },
+      "to": { "pageId": "bf1bb328bd3e83b0b012816582599b5b", "sectionId": "dikw-distinction" },
+      "evidence": "explicit",
+      "overviewGroup": 5
+    },
+    {
+      "id": "library-definition-to-origin",
+      "kind": "sequence",
+      "label": "從定義追溯起源",
+      "description": "了解圖書館有哪些特徵之後，再分開看名稱的由來與機構如何出現。名稱、機構設立與對外開放可以是三件不同的事。",
+      "from": { "pageId": "6c81b2318fd44576a2f20964527ad7b4", "sectionId": "traditional-definition" },
+      "to": { "pageId": "17b45e25b5504938b2a131f3a3da384e", "sectionId": "name-origin" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "library-origin-to-functions",
+      "kind": "sequence",
+      "label": "從機構歷史看社會角色",
+      "description": "圖書館歷史可以用來理解文化典藏的角色。接著看它如何承擔資訊服務、教育與社區知識創造等功能。",
+      "from": { "pageId": "17b45e25b5504938b2a131f3a3da384e", "sectionId": "western-history" },
+      "to": { "pageId": "c7b981ea95db407381f6c7d8060dd3ee", "sectionId": "functions-overview" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "library-functions-to-values",
+      "kind": "sequence",
+      "label": "用價值判斷服務取捨",
+      "description": "文化典藏、資訊服務與教育說明圖書館做哪些事。核心價值說明館員遇到資源有限、讀者需求衝突時，可以用哪些原則決定優先順序。",
+      "from": { "pageId": "c7b981ea95db407381f6c7d8060dd3ee", "sectionId": "functions-overview" },
+      "to": { "pageId": "549556f1576a4fd499dc5c13acf96d2c", "sectionId": "why-values" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "library-values-to-formats",
+      "kind": "sequence",
+      "label": "把服務價值帶入不同型態",
+      "description": "自動化、數位館藏、網站與互動服務各改變不同的工作。可沿著服務與公平取用等價值，比較這些型態各為讀者解決什麼問題。",
+      "from": { "pageId": "549556f1576a4fd499dc5c13acf96d2c", "sectionId": "gorman-values" },
+      "to": { "pageId": "4df23c3b1fa74ce4bf57336ec8e443f7", "sectionId": "format-comparison" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "library-formats-to-regulation",
+      "kind": "related",
+      "label": "從服務型態轉看營運規範",
+      "description": "型態比較說明圖書館如何提供實體、數位與網站服務。《圖書館法》第 8 條則說明圖書館辦理服務可依哪些規定。",
+      "from": { "pageId": "4df23c3b1fa74ce4bf57336ec8e443f7", "sectionId": "format-comparison" },
+      "to": { "pageId": "6abbb328bd3e8276b95a8117b232f332", "sectionId": "article-8" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "modern-definition-in-law",
+      "kind": "overview",
+      "label": "以法律界定館藏與服務",
+      "description": "定義擴充反映載體的電子化及網路取用。對照《圖書館法》第 2 條，可看出數位媒體與網路資源如何納入法定的圖書資訊範圍。",
+      "from": { "pageId": "6c81b2318fd44576a2f20964527ad7b4", "sectionId": "definition-shift" },
+      "to": { "pageId": "6abbb328bd3e8276b95a8117b232f332", "sectionId": "article-2" },
+      "evidence": "explicit",
+      "overviewGroup": 6
+    },
+    {
+      "id": "formats-and-reader-services",
+      "kind": "related",
+      "label": "對照館藏形式與讀者需求",
+      "description": "點字書例子顯示為什麼服務必須照顧不同讀者。可連到《圖書館法》第 9 條，一起理解圖書館業務與特殊讀者服務。",
+      "from": { "pageId": "6c81b2318fd44576a2f20964527ad7b4", "sectionId": "legal-definition" },
+      "to": { "pageId": "6abbb328bd3e8276b95a8117b232f332", "sectionId": "article-9" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "equity-and-information-rights",
+      "kind": "related",
+      "label": "對照公平取用與資訊權益",
+      "description": "核心價值說明館員為何重視公平取用。《圖書館法》第 7 條則從法律角度說明民眾享有圖書資訊權益。",
+      "from": { "pageId": "549556f1576a4fd499dc5c13acf96d2c", "sectionId": "ala-values" },
+      "to": { "pageId": "6abbb328bd3e8276b95a8117b232f332", "sectionId": "article-7" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "institution-and-recording-media",
+      "kind": "related",
+      "label": "並讀保存機構與紀錄載體",
+      "description": "機構史追問人們在哪裡收藏和保存文化紀錄，傳播媒體史追問這些紀錄寫在哪些材料上。兩個角度一起讀，可以看出資料如何保存與流通。",
+      "from": { "pageId": "17b45e25b5504938b2a131f3a3da384e", "sectionId": "western-history" },
+      "to": { "pageId": "4e2c6f6be6484b71be0e8a08b3bd76a3", "sectionId": "western-media" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "paperless-library-services",
+      "kind": "related",
+      "label": "追問數位載體如何改變服務",
+      "description": "無紙社會討論電子媒體如何影響閱讀與提供資料的方式。數位圖書館可以用來看這些變化如何體現在館藏與取用服務。",
+      "from": { "pageId": "0fea1e9b6ff7400e9630c03b280f2256", "sectionId": "library-impact" },
+      "to": { "pageId": "4df23c3b1fa74ce4bf57336ec8e443f7", "sectionId": "digital-library" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "institution-and-profession-histories",
+      "kind": "related",
+      "label": "對照機構史與專業史",
+      "description": "機構史關心圖書館的設立、館藏及開放。專業史關心專門知識、工具、學會和教育的建立。兩條線可互相補充。",
+      "from": { "pageId": "17b45e25b5504938b2a131f3a3da384e", "sectionId": "western-history" },
+      "to": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "profession-foundations" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "field-to-profession",
+      "kind": "sequence",
+      "label": "追溯專業如何形成",
+      "description": "圖書館學的定義列出了研究的知識與實務，再往下看這些知識如何透過著作、工作工具、學會與教育成為一門專業。",
+      "from": { "pageId": "0d2eb11965bc4354bbfb5134069295cd", "sectionId": "library-science-scope" },
+      "to": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "profession-foundations" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "profession-to-research-questions",
+      "kind": "sequence",
+      "label": "從專業形成走到研究內容",
+      "description": "學會與正式教育讓專業知識得以累積。接下來可從歷史、理論與實務三個面向理解圖書館學研究哪些問題。",
+      "from": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "profession-foundations" },
+      "to": { "pageId": "41730964099649c4945da9926f12f15e", "sectionId": "research-perspectives" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "service-principles-to-theory",
+      "kind": "sequence",
+      "label": "從服務原則追問理論基礎",
+      "description": "圖書館五律先回答圖書館應如何服務。Shera 的社會知識論再追問，館員為何需要理解知識在社會中的創造、流通與利用。",
+      "from": { "pageId": "41730964099649c4945da9926f12f15e", "sectionId": "five-laws" },
+      "to": { "pageId": "531b1af196d24c609522b839bbc2bbab", "sectionId": "social-epistemology" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "five-laws-for-web-services",
+      "kind": "related",
+      "label": "把五律用在網站服務",
+      "description": "例如「節省讀者的時間」可以拿來檢視網站是否讓使用者容易找到所需資源。五律的網站延伸與圖書館網站型態可一起閱讀。",
+      "from": { "pageId": "dfeec1e368f247979bfcdf10952f67f5", "sectionId": "website-five-laws" },
+      "to": { "pageId": "4df23c3b1fa74ce4bf57336ec8e443f7", "sectionId": "web-library" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "professional-education-and-integration",
+      "kind": "related",
+      "label": "從教育制度理解學科整合",
+      "description": "專業教育解決館員如何受訓的問題。課程及系所名稱後來納入資訊科學，提供觀察兩門學科實際交會的線索。",
+      "from": { "pageId": "460bdf7896b04d6c9f2854f6816b05e2", "sectionId": "taiwan-education" },
+      "to": { "pageId": "412bb328bd3e81339ab9cf803a09d153", "sectionId": "institutional-shifts" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "shera-across-fields",
+      "kind": "related",
+      "label": "沿 Shera 串起理論與人物",
+      "description": "Shera 在圖書館學篇回應學科理論的問題，在資訊科學先驅篇則放回其教育、研究成果與專業貢獻來理解。",
+      "from": { "pageId": "531b1af196d24c609522b839bbc2bbab", "sectionId": "social-epistemology" },
+      "to": { "pageId": "412bb328bd3e8174aee6c05881543b0d", "sectionId": "shera" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "social-knowledge-to-dikw",
+      "kind": "related",
+      "label": "釐清社會知識論裡的知識",
+      "description": "Shera 的問題是知識如何在社會中流通與被利用。再讀 DIKW，可以進一步區分原始資料、經整理的資訊與人所掌握的知識。",
+      "from": { "pageId": "531b1af196d24c609522b839bbc2bbab", "sectionId": "social-epistemology" },
+      "to": { "pageId": "412bb328bd3e8186b639f8275b88e9a2", "sectionId": "dikw-distinction" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "dikw-to-information-properties",
+      "kind": "sequence",
+      "label": "用不同角度理解資訊",
+      "description": "DIKW 先說明資訊與資料、知識的區別。Buckland 從物件、傳達過程與知識三個角度，進一步說明同一個詞在不同情境可以指什麼。",
+      "from": { "pageId": "412bb328bd3e8186b639f8275b88e9a2", "sectionId": "dikw-distinction" },
+      "to": { "pageId": "412bb328bd3e8186b639f8275b88e9a2", "sectionId": "buckland-information" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "knowledge-types-to-organization",
+      "kind": "related",
+      "label": "把知識種類帶入知識組織",
+      "description": "知識可能已記錄成文件，也可能存在於個人經驗。知識組織策略會依知識的形式，選擇整理可記錄的資源或促進人與人交流。",
+      "from": { "pageId": "412bb328bd3e8186b639f8275b88e9a2", "sectionId": "knowledge-types" },
+      "to": { "pageId": "412bb328bd3e813bb797f47b5e42c4b4", "sectionId": "organization-strategies" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "community-as-a-librarianship-focus",
+      "kind": "related",
+      "label": "把社區核心觀點落到讀者需求",
+      "description": "新圖書館學關心理解社區及促進知識創造。社區圖書館學可作為實務對照，觀察館員如何與居民合作、依需求安排服務。",
+      "from": { "pageId": "0d2eb11965bc4354bbfb5134069295cd", "sectionId": "community-centered-librarianship" },
+      "to": { "pageId": "4f782bcbb2a24a66a13f92d7cc6b68df", "sectionId": "community-librarianship" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "information-scope-to-history",
+      "kind": "sequence",
+      "label": "從研究範圍回看歷史",
+      "description": "先理解資訊科學關心的資訊流程和檢索問題，再讀文獻工作、科技資訊交流等力量如何影響這些研究的發展。",
+      "from": { "pageId": "412bb328bd3e81b3bd84ea31445a39cd", "sectionId": "information-science-definition" },
+      "to": { "pageId": "ec4bb328bd3e83a69f08810e49c2fccd", "sectionId": "development-context" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "history-to-information-pioneers",
+      "kind": "sequence",
+      "label": "從歷史主線找到具體方法",
+      "description": "沿著資訊科學形成時遇到的文獻與檢索問題，進一步閱讀魯恩等先驅如何以摘要、索引及其他工具處理問題。",
+      "from": { "pageId": "ec4bb328bd3e83a69f08810e49c2fccd", "sectionId": "development-context" },
+      "to": { "pageId": "412bb328bd3e8174aee6c05881543b0d", "sectionId": "luhn" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "information-pioneers-continued",
+      "kind": "sequence",
+      "label": "延續先驅的獲獎年序",
+      "description": "兩頁以 ASIS 得獎年份編排，從 1964–1976 年的上篇接到 1977–1987 年的下篇。可循相同方式比較人物面對的問題、方法與影響。",
+      "from": { "pageId": "412bb328bd3e8174aee6c05881543b0d", "sectionId": "luhn" },
+      "to": { "pageId": "5cfbb328bd3e839985c981fc833a938a", "sectionId": "kent" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "oclc-and-library-automation",
+      "kind": "related",
+      "label": "用共享書目理解跨館自動化",
+      "description": "Kilgour 推動的 OCLC 讓圖書館可以共同建立及使用書目。這個案例把館內資料處理延伸到館際合作，也讓讀者更容易知道哪些館有相關館藏。",
+      "from": { "pageId": "5cfbb328bd3e839985c981fc833a938a", "sectionId": "kilgour" },
+      "to": { "pageId": "4df23c3b1fa74ce4bf57336ec8e443f7", "sectionId": "format-comparison" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "integration-to-community",
+      "kind": "sequence",
+      "label": "從學科交會走到社區情境",
+      "description": "圖書資訊學把人、資訊與科技連在一起。社區個案可以進一步辨別，哪些問題要從科技與參與條件理解，哪些需要館員與居民一起處理。",
+      "from": { "pageId": "412bb328bd3e81339ab9cf803a09d153", "sectionId": "common-problems" },
+      "to": { "pageId": "4f782bcbb2a24a66a13f92d7cc6b68df", "sectionId": "community-application" },
+      "evidence": "explicit"
+    },
+    {
+      "id": "data-origins-to-workflow",
+      "kind": "sequence",
+      "label": "從學科來源看到工作流程",
+      "description": "統計、運算與領域知識各有來源。資料科學的工作流程說明這些專業如何一起定義問題、整理與分析資料、解讀結果。",
+      "from": { "pageId": "bf1bb328bd3e83b0b012816582599b5b", "sectionId": "origins" },
+      "to": { "pageId": "bf1bb328bd3e83b0b012816582599b5b", "sectionId": "data-science-workflow" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "library-values-in-data-use",
+      "kind": "related",
+      "label": "用公共價值判斷分析結果",
+      "description": "資料分析可以提供服務改善的證據。排定服務優先順序時，仍要用公平取用、隱私和專業判斷來評估結果對不同讀者的影響。",
+      "from": { "pageId": "549556f1576a4fd499dc5c13acf96d2c", "sectionId": "ala-values" },
+      "to": { "pageId": "bf1bb328bd3e83b0b012816582599b5b", "sectionId": "public-values" },
+      "evidence": "editorial"
+    },
+    {
+      "id": "information-and-data-science-histories",
+      "kind": "related",
+      "label": "比較兩門學科的歷史來源",
+      "description": "資訊科學的脈絡包含文獻工作、資訊檢索與科技資訊交流。資料科學有統計、資料分析與運算等重要根源，兩者在處理資訊與資料問題時形成交集。",
+      "from": { "pageId": "ec4bb328bd3e83a69f08810e49c2fccd", "sectionId": "development-context" },
+      "to": { "pageId": "bf1bb328bd3e83b0b012816582599b5b", "sectionId": "information-science-comparison" },
+      "evidence": "explicit"
+    }
+  ]
+}

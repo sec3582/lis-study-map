@@ -1,0 +1,47 @@
+[
+  {
+    "id": "origin-to-siku-catalog",
+    "kind": "cross-subject",
+    "label": "從藏書場所讀到館藏目錄",
+    "description": "文淵閣是藏書場所，《四庫全書》是典籍彙編，《四庫全書總目》則把典籍分類、介紹與評述。對照圖書館史與目錄書，可以理解館藏如何透過整理而更容易查找。",
+    "from": { "pageId": "17b45e25b5504938b2a131f3a3da384e", "sectionId": "chinese-history" },
+    "to": { "pageId": "67febf2dc61049f799bb104ff8a30d71", "sectionId": "siku-catalog" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "shera-to-bibliographic-organization",
+    "kind": "cross-subject",
+    "label": "用描述、分類與索引支援知識利用",
+    "description": "Shera 關心知識如何在社會中傳播與利用。技術服務說明描述編目如何記錄特徵、分類如何指出類屬，以及目錄與索引如何為讀者提供查找途徑。",
+    "from": { "pageId": "531b1af196d24c609522b839bbc2bbab", "sectionId": "social-epistemology" },
+    "to": { "pageId": "d83e9f8b43b544c490c46a0b48ffed0b", "sectionId": "shera-three-levels" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "retrieval-points-to-opac",
+    "kind": "cross-subject",
+    "label": "把檢索點做成讀者可用的入口",
+    "description": "圖書館的現代定義提到為資訊建立檢索點。線上公用目錄（OPAC）讓讀者從著者、書名或主題標目等入口找館藏，後續世代又提供關鍵字等查詢方式。",
+    "from": { "pageId": "6c81b2318fd44576a2f20964527ad7b4", "sectionId": "modern-definition" },
+    "to": { "pageId": "f50ebffa4aa546c29151aa51b325b2ab", "sectionId": "opac-access" },
+    "evidence": "editorial"
+  },
+  {
+    "id": "law-to-cataloging-standards",
+    "kind": "cross-subject",
+    "label": "把圖書館法的技術規範放進編目工作",
+    "description": "兩科都引用《圖書館法》第 6 條。圖書資訊學說明技術規範的範圍與訂定方式；技術服務用一本新書，對照分類、編目、建檔與檢索各涉及哪些館務。",
+    "from": { "pageId": "6abbb328bd3e8276b95a8117b232f332", "sectionId": "articles-5-6" },
+    "to": { "pageId": "7f8bb328bd3e828683e901f87980411a", "sectionId": "technical-standards" },
+    "evidence": "explicit"
+  },
+  {
+    "id": "international-bibliography-and-documentation",
+    "kind": "cross-subject",
+    "label": "從國際書目理解文獻學與書目控制",
+    "description": "兩科都追到 1895 年成立的國際書目學會（IIB）。圖書資訊學由整理全球文獻進入文獻學；技術服務從建立國際書目、掌握知識資源追溯書目控制。",
+    "from": { "pageId": "48bbb328bd3e82e794a681d28fa509b3", "sectionId": "world-documentation" },
+    "to": { "pageId": "c541283df20948d6a303b57e927c4620", "sectionId": "historical-origins" },
+    "evidence": "explicit"
+  }
+]

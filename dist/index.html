@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="從圖書資訊學與技術服務的全景出發，沿著科內與跨科關聯讀到 Notion 筆記原文。">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f5f7f3">
+  <title>圖書資訊學 × 技術服務｜概念地圖</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./reader-resize.js"></script>
+  <script type="module" src="./notion-sync.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#reading">跳到閱讀區</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="圖資筆記，回到兩科總覽">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>圖資筆記</span>
+      </a>
+      <div class="header-actions">
+        <a id="subject-source" class="source-button" href="https://app.notion.com/p/3f6bb328bd3e809aad08c7ca6ff4e5c0" target="_blank" rel="noopener" hidden>Notion 原始筆記</a>
+        <button id="sync-open" class="source-button sync-primary" type="button" aria-haspopup="dialog">檢查 Notion 更新</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-intro">
+      <div>
+        <h1 id="page-title">圖書資訊學 × 技術服務</h1>
+        <p id="page-description">進入任一科看完整地圖，或沿跨科關係對照原文。</p>
+      </div>
+      <p class="scope" id="scope" hidden></p>
+    </div>
+    <nav id="subject-navigation" class="subject-navigation" aria-label="概念地圖" hidden></nav>
+    <div class="workspace">
+      <section class="map-panel" id="map" aria-labelledby="map-heading" tabindex="-1">
+        <div class="map-bar">
+          <h2 id="map-heading">兩科總覽</h2>
+          <a href="#" id="reset" class="reset-link" hidden>回到科目全景</a>
+        </div>
+        <div id="map-surface" class="map-surface">
+          <div id="map-grid" class="map-grid"></div>
+          <canvas id="map-lines" aria-hidden="true"></canvas>
+          <div id="map-labels"></div>
+          <p id="loading" class="loading" role="status">載入概念地圖…</p>
+        </div>
+      </section>
+      <div id="reader-resize" class="reader-resize" role="separator" aria-orientation="vertical"
+        aria-controls="reading" aria-label="閱讀區寬度" aria-description="按左右方向鍵調整寬度，Home 設為最窄，End 設為最寬"
+        tabindex="0" hidden></div>
+      <aside id="reading" class="reading" aria-label="閱讀區" tabindex="-1" hidden>
+        <div id="reading-content"></div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="sync-dialog" class="sync-dialog" aria-labelledby="sync-title">
+    <div class="sync-dialog-body">
+      <h2 id="sync-title">Notion 筆記更新</h2>
+      <p id="sync-status" class="sync-status" role="status" aria-live="polite"></p>
+      <div id="sync-results" class="sync-results"></div>
+    </div>
+    <div class="sync-actions">
+      <button id="sync-retry" class="source-button" type="button" hidden>再次檢查</button>
+      <button id="sync-close" class="source-button" type="button">關閉</button>
+      <button id="sync-apply" class="source-button sync-primary" type="button" hidden>確認匯入</button>
+    </div>
+  </dialog>
+</body>
+</html>

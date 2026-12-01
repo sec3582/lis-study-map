@@ -14,6 +14,7 @@
 - `dist/` 的 HTML、CSS 和前端 JavaScript 是直接維護的介面。保留概念地圖、閱讀面板與 Notion 原文連結的操作。
 - `worker/` 負責網站執行與 Notion 同步。現有同步分成「檢查更新」和「確認匯入」，保留兩步流程。
 - 驗證時依序執行 `node build.mjs` 和 `node build-worker.mjs`。保留 `.openai/hosting.json` 的網站設定，避免將憑證提交到 GitHub。
+- GitHub Pages 是公開的靜態版本。`main` 合併後由 `.github/workflows/pages.yml` 執行 `node build-pages.mjs` 並發布 `_site/`。這個版本沒有 worker，因此隱藏 Notion 同步按鈕，內容以 `content/` 為準。網站位於 `/lis-study-map/` 子路徑，`dist/` 的資源須使用相對路徑。
 
 ## 筆記異動的處理方式
 

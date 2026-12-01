@@ -1,6 +1,7 @@
 // 產生 GitHub Pages 用的靜態網站（_site/）。
 // GitHub Pages 沒有 worker，因此不包含 Notion 同步；地圖資料來自 dist/data.json。
 // 請先執行 node build.mjs。
+import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 
 const source = new URL('./dist/', import.meta.url);
@@ -26,6 +27,12 @@ try {
     const script = await readFile(new URL(file, source), 'utf8');
     const rootFetch = script.match(/fetch\(\s*["'`]\/[^"'`]*/);
     if (rootFetch) throw new Error(`dist/${file} fetches a root-relative path: ${rootFetch[0]}`);
+  }
+
+  // 檔案內容一變，網址就跟著變，瀏覽器不會繼續使用舊的樣式與程式。
+  for (const file of ['style.css', 'app.js', 'reader-resize.js']) {
+    const version = createHash('sha256').update(await readFile(new URL(file, source))).digest('hex').slice(0, 10);
+    html = replaceOnce(html, `"./${file}"`, `"./${file}?v=${version}"`, `reference to ${file}`);
   }
 
   const data = JSON.parse(await readFile(new URL('data.json', source), 'utf8'));

@@ -2,7 +2,7 @@ const storageKey = "lis-study-map.reader-width";
 const dividerWidth = 24;
 const minimumMapWidth = 640;
 const minimumReaderWidth = 310;
-const defaultReaderWidth = 326;
+const defaultReaderWidth = 420;
 const keyStep = 24;
 
 function storedWidth() {
